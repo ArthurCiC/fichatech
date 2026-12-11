@@ -25,7 +25,7 @@ A proposta é oferecer uma ferramenta que facilite a organização das informaç
 
 - Java 21
 - Spring Boot
-- PostgreSQL
+- MySQL 8.0
 - HTML5
 - CSS3
 - JavaScript
